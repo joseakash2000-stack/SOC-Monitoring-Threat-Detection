@@ -324,7 +324,7 @@ index=main sourcetype=suricata
 | sort - _time
 ```
 
-**Expected classification:** Critical, CVSS 9.8, T1190, Exploit Attempt.
+**Expected classification:** High, CVSS 7.5, T1190, Exploit Attempt.
 
 ## 22. Nmap Network Scanning
 

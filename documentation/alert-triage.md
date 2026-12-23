@@ -46,8 +46,8 @@ The alert indicates an attempted SQL injection against a Drupal application. The
 
 | Field | Assessment |
 |---|---|
-| Severity | Critical |
-| CVSS | 9.8 |
+| Severity | High |
+| CVSS | 7.5 |
 | CVE | CVE-2020-3452 |
 | MITRE Tactic | Initial Access |
 | MITRE Technique | Exploit Public-Facing Application |
@@ -57,7 +57,7 @@ The alert indicates an attempted SQL injection against a Drupal application. The
 
 ### Analyst Assessment
 
-The detection indicates an attempted path traversal / unauthenticated file-read attack against Cisco ASA or Firepower infrastructure. The Critical severity requires validation of the affected device and investigation for evidence of successful exploitation.
+The detection indicates an attempted path traversal / unauthenticated file-read attack against Cisco ASA or Firepower infrastructure. The High severity requires validation of the affected device and investigation for evidence of successful exploitation.
 
 ### L1 Investigation
 

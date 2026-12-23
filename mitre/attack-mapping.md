@@ -9,7 +9,7 @@ This document maps selected Suricata detections to MITRE ATT&CK techniques for S
 | Detection / Activity | Severity | Threat Category | Tactic | Technique | MITRE ID |
 |---|---|---|---|---|---|
 | ET SCAN Possible Nmap User-Agent Observed | Medium | Network Scan | Discovery | Network Service Discovery | T1046 |
-| Cisco ASA / Firepower Path Traversal — CVE-2020-3452 | Critical | Exploit Attempt | Initial Access | Exploit Public-Facing Application | T1190 |
+| Cisco ASA / Firepower Path Traversal — CVE-2020-3452 | High | Exploit Attempt | Initial Access | Exploit Public-Facing Application | T1190 |
 | Cisco RV320/RV325 Config Disclosure — CVE-2019-1653 | High | Exploit Attempt | Initial Access | Exploit Public-Facing Application | T1190 |
 | D-Link DSL-2750B OS Command Injection — CVE-2016-20017 | Critical | Command Injection | Execution | Command and Scripting Interpreter | T1059 |
 | F5 TMUI RCE — CVE-2020-5902 | Critical | RCE Attempt | Initial Access | Exploit Public-Facing Application | T1190 |
